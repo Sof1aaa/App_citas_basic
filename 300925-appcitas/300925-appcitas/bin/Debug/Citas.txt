@@ -1,0 +1,5 @@
+1025640790|Presencial|Medicina General, Odontología|09/10/2025 10:25
+1025640790|Virtual|Medicina General, Promoción y prevención|26/10/2025 08:30
+1025640790|Presencial|Medicina General, Odontología|16/10/2025 11:30
+1025640790|Virtual|Medicina General|15/10/2025 08:30
+1025640790|Virtual|Medicina General, Odontología, Pediatría|08/10/2025 10:00

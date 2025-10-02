@@ -35,15 +35,18 @@
             this.rbtPres = new System.Windows.Forms.RadioButton();
             this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.checkBox4 = new System.Windows.Forms.CheckBox();
-            this.checkBox3 = new System.Windows.Forms.CheckBox();
-            this.checkBox2 = new System.Windows.Forms.CheckBox();
-            this.checkBox1 = new System.Windows.Forms.CheckBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.monthCalendar = new System.Windows.Forms.MonthCalendar();
+            this.cbPP = new System.Windows.Forms.CheckBox();
+            this.cbPed = new System.Windows.Forms.CheckBox();
+            this.cbOd = new System.Windows.Forms.CheckBox();
+            this.cbMedGe = new System.Windows.Forms.CheckBox();
             this.txtDoc = new System.Windows.Forms.TextBox();
             this.btnSolicitar = new System.Windows.Forms.Button();
-            this.monthCalendar1 = new System.Windows.Forms.MonthCalendar();
-            this.label3 = new System.Windows.Forms.Label();
+            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+            this.aDMINToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.panel1.SuspendLayout();
+            this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
             // label1
@@ -110,11 +113,11 @@
             // panel1
             // 
             this.panel1.Controls.Add(this.label3);
-            this.panel1.Controls.Add(this.monthCalendar1);
-            this.panel1.Controls.Add(this.checkBox4);
-            this.panel1.Controls.Add(this.checkBox3);
-            this.panel1.Controls.Add(this.checkBox2);
-            this.panel1.Controls.Add(this.checkBox1);
+            this.panel1.Controls.Add(this.monthCalendar);
+            this.panel1.Controls.Add(this.cbPP);
+            this.panel1.Controls.Add(this.cbPed);
+            this.panel1.Controls.Add(this.cbOd);
+            this.panel1.Controls.Add(this.cbMedGe);
             this.panel1.Controls.Add(this.txtDoc);
             this.panel1.Controls.Add(this.label1);
             this.panel1.Controls.Add(this.dateTimePicker1);
@@ -128,45 +131,60 @@
             this.panel1.Size = new System.Drawing.Size(556, 367);
             this.panel1.TabIndex = 5;
             // 
-            // checkBox4
+            // label3
             // 
-            this.checkBox4.AutoSize = true;
-            this.checkBox4.Location = new System.Drawing.Point(63, 227);
-            this.checkBox4.Name = "checkBox4";
-            this.checkBox4.Size = new System.Drawing.Size(140, 17);
-            this.checkBox4.TabIndex = 7;
-            this.checkBox4.Text = "Promoción y prevención";
-            this.checkBox4.UseVisualStyleBackColor = true;
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(313, 34);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(69, 13);
+            this.label3.TabIndex = 9;
+            this.label3.Text = "Fecha y hora";
             // 
-            // checkBox3
+            // monthCalendar
             // 
-            this.checkBox3.AutoSize = true;
-            this.checkBox3.Location = new System.Drawing.Point(63, 204);
-            this.checkBox3.Name = "checkBox3";
-            this.checkBox3.Size = new System.Drawing.Size(69, 17);
-            this.checkBox3.TabIndex = 7;
-            this.checkBox3.Text = "Pediatría";
-            this.checkBox3.UseVisualStyleBackColor = true;
+            this.monthCalendar.Location = new System.Drawing.Point(316, 57);
+            this.monthCalendar.Name = "monthCalendar";
+            this.monthCalendar.TabIndex = 8;
             // 
-            // checkBox2
+            // cbPP
             // 
-            this.checkBox2.AutoSize = true;
-            this.checkBox2.Location = new System.Drawing.Point(63, 181);
-            this.checkBox2.Name = "checkBox2";
-            this.checkBox2.Size = new System.Drawing.Size(85, 17);
-            this.checkBox2.TabIndex = 7;
-            this.checkBox2.Text = "Odontología";
-            this.checkBox2.UseVisualStyleBackColor = true;
+            this.cbPP.AutoSize = true;
+            this.cbPP.Location = new System.Drawing.Point(63, 227);
+            this.cbPP.Name = "cbPP";
+            this.cbPP.Size = new System.Drawing.Size(140, 17);
+            this.cbPP.TabIndex = 7;
+            this.cbPP.Text = "Promoción y prevención";
+            this.cbPP.UseVisualStyleBackColor = true;
             // 
-            // checkBox1
+            // cbPed
             // 
-            this.checkBox1.AutoSize = true;
-            this.checkBox1.Location = new System.Drawing.Point(63, 158);
-            this.checkBox1.Name = "checkBox1";
-            this.checkBox1.Size = new System.Drawing.Size(107, 17);
-            this.checkBox1.TabIndex = 7;
-            this.checkBox1.Text = "Medicina general";
-            this.checkBox1.UseVisualStyleBackColor = true;
+            this.cbPed.AutoSize = true;
+            this.cbPed.Location = new System.Drawing.Point(63, 204);
+            this.cbPed.Name = "cbPed";
+            this.cbPed.Size = new System.Drawing.Size(69, 17);
+            this.cbPed.TabIndex = 7;
+            this.cbPed.Text = "Pediatría";
+            this.cbPed.UseVisualStyleBackColor = true;
+            // 
+            // cbOd
+            // 
+            this.cbOd.AutoSize = true;
+            this.cbOd.Location = new System.Drawing.Point(63, 181);
+            this.cbOd.Name = "cbOd";
+            this.cbOd.Size = new System.Drawing.Size(85, 17);
+            this.cbOd.TabIndex = 7;
+            this.cbOd.Text = "Odontología";
+            this.cbOd.UseVisualStyleBackColor = true;
+            // 
+            // cbMedGe
+            // 
+            this.cbMedGe.AutoSize = true;
+            this.cbMedGe.Location = new System.Drawing.Point(63, 158);
+            this.cbMedGe.Name = "cbMedGe";
+            this.cbMedGe.Size = new System.Drawing.Size(107, 17);
+            this.cbMedGe.TabIndex = 7;
+            this.cbMedGe.Text = "Medicina general";
+            this.cbMedGe.UseVisualStyleBackColor = true;
             // 
             // txtDoc
             // 
@@ -186,20 +204,22 @@
             this.btnSolicitar.UseVisualStyleBackColor = true;
             this.btnSolicitar.Click += new System.EventHandler(this.btnSolicitar_Click);
             // 
-            // monthCalendar1
+            // menuStrip1
             // 
-            this.monthCalendar1.Location = new System.Drawing.Point(316, 57);
-            this.monthCalendar1.Name = "monthCalendar1";
-            this.monthCalendar1.TabIndex = 8;
+            this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.aDMINToolStripMenuItem});
+            this.menuStrip1.Location = new System.Drawing.Point(0, 0);
+            this.menuStrip1.Name = "menuStrip1";
+            this.menuStrip1.Size = new System.Drawing.Size(653, 24);
+            this.menuStrip1.TabIndex = 6;
+            this.menuStrip1.Text = "menuStrip1";
             // 
-            // label3
+            // aDMINToolStripMenuItem
             // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(313, 34);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(69, 13);
-            this.label3.TabIndex = 9;
-            this.label3.Text = "Fecha y hora";
+            this.aDMINToolStripMenuItem.Name = "aDMINToolStripMenuItem";
+            this.aDMINToolStripMenuItem.Size = new System.Drawing.Size(58, 20);
+            this.aDMINToolStripMenuItem.Text = "ADMIN";
+            this.aDMINToolStripMenuItem.Click += new System.EventHandler(this.aDMINToolStripMenuItem_Click);
             // 
             // Cita
             // 
@@ -207,11 +227,16 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(653, 435);
             this.Controls.Add(this.panel1);
+            this.Controls.Add(this.menuStrip1);
+            this.MainMenuStrip = this.menuStrip1;
             this.Name = "Cita";
             this.Text = "Cita";
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
+            this.menuStrip1.ResumeLayout(false);
+            this.menuStrip1.PerformLayout();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -226,11 +251,13 @@
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.TextBox txtDoc;
         private System.Windows.Forms.Button btnSolicitar;
-        private System.Windows.Forms.CheckBox checkBox4;
-        private System.Windows.Forms.CheckBox checkBox3;
-        private System.Windows.Forms.CheckBox checkBox2;
-        private System.Windows.Forms.CheckBox checkBox1;
+        private System.Windows.Forms.CheckBox cbPP;
+        private System.Windows.Forms.CheckBox cbPed;
+        private System.Windows.Forms.CheckBox cbOd;
+        private System.Windows.Forms.CheckBox cbMedGe;
         private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.MonthCalendar monthCalendar1;
+        private System.Windows.Forms.MonthCalendar monthCalendar;
+        private System.Windows.Forms.MenuStrip menuStrip1;
+        private System.Windows.Forms.ToolStripMenuItem aDMINToolStripMenuItem;
     }
 }

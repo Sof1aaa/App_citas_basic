@@ -23,7 +23,7 @@ namespace _300925_appcitas
             
             string usu = txtDoc.Text.ToLower();
             string con = txtContra.Text;
-            if (usu == "1025640790" || usu == "999888777")
+            if (usu == "1025640790" || usu == "111")
             {
                 
                 if (con == "010101")
@@ -33,7 +33,7 @@ namespace _300925_appcitas
                     trae.Show();
                     this.Hide();
                 }
-                if (con == "999888777")
+                if (con == "111")
                 {
                     Admin trae = new Admin();
                     trae.Show();
